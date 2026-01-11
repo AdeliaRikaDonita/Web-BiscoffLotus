@@ -1,0 +1,650 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+/* WARNA */
+:root { --lotus-red: #c4161c; }
+
+/* ================= TOP BAR ================= */
+.top-bar {
+    background: var(--lotus-red);
+    padding: 8px 50px;
+}
+
+.top-menu {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+}
+
+.top-menu a,
+.top-menu a:visited,
+.top-menu a:hover,
+.top-menu a:active {
+    color: #fff;
+    font-size: 12px;
+    text-decoration: none;
+    opacity: 0.95;
+    line-height: 1;
+}
+
+.top-menu a:hover { opacity: 0.8; }
+
+/* ================= NAVBAR ================= */
+.main-nav {
+    background: var(--lotus-red);
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 10px 50px 18px;
+}
+
+.logo {
+    height: 120px;
+    margin-top: -24px;
+    display: block;
+}
+
+.main-nav nav {
+    display: flex;
+    align-items: center;
+    gap: 52px;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    transform: translateY(-6px);
+}
+
+.main-nav a,
+.main-nav a:visited {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+}
+
+.main-nav a:hover { opacity: 0.85; }
+
+/* ================= HERO ================= */
+.hero {
+    background: var(--lotus-red);
+    height: 600px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 160px;
+    background: #fdecec;
+    transform: translateY(-50%);
+    z-index: 1;
+}
+
+.image-area { position: relative; width: 100%; height: 100%; }
+
+.jar {
+    height: 460px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -55%);
+    z-index: 3;
+}
+
+.biscuit {
+    position: absolute;
+    width: 220px;
+    height: auto;
+    z-index: 2;
+    filter: drop-shadow(0 20px 18px rgba(0,0,0,0.2));
+}
+
+.b1 { left: 40px;  top: 110px; transform: rotate(-20deg); }
+.b2 { left: 220px; top: 360px; transform: rotate(15deg); }
+.b3 { right: 260px; top: 130px; transform: rotate(20deg); }
+.b4 { right: 80px;  top: 360px; transform: rotate(-15deg); }
+
+/* SCROLL BUTTON */
+.scroll-down{
+    position: absolute;
+    left: 50%;
+    bottom: 26px;
+    transform: translateX(-50%);
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+    text-decoration: none;
+    line-height: 0;
+}
+
+.scroll-down svg{
+    width: 28px;
+    height: 28px;
+    fill: none;
+    stroke: #fff;
+    stroke-width: 4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* ================= SECTION PUTIH ================= */
+.delight { background: #fff; padding: 120px 80px; }
+
+.delight-container {
+    display: flex;
+    align-items: center;
+    gap: 120px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.delight-image img {
+    width: 420px;
+    transform: rotate(-20deg);
+    filter: drop-shadow(0 30px 25px rgba(0,0,0,0.15));
+}
+
+.delight-text h2 {
+    color: var(--lotus-red);
+    font-size: 56px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.delight-text p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #555;
+    max-width: 520px;
+    margin-bottom: 40px;
+}
+
+.btn-outline {
+    display: inline-block;
+    padding: 18px 36px;
+    border: 2px solid var(--lotus-red);
+    color: var(--lotus-red);
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.btn-outline:hover { background: var(--lotus-red); color: #fff; }
+
+/* ================= HALAMAN TERAKHIR (PROMO MERAH) ================= */
+.next-red{
+    background: var(--lotus-red);
+    padding: 70px 0;
+}
+
+/* ✅ lebih lebar biar judul "panjang ke samping" */
+.next-red-container{
+    max-width: 1600px;         /* sebelumnya 1400px */
+    margin: auto;
+    padding: 0 60px;           /* sedikit lebih lebar di layar */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+    min-height: 560px;
+}
+
+/* ✅ text dibuat lebih lebar supaya ga wrap kebanyakan */
+.next-red-text{
+    flex: 1.2;                 /* lebih besar dari sebelumnya */
+    color: #fff;
+    max-width: 900px;          /* lebarin */
+}
+
+.next-red-text h2{
+    font-family: "Oswald", Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    font-size: 72px;           /* mirip contoh: lebih panjang & tebal */
+    line-height: 1.05;
+    margin-bottom: 18px;
+}
+
+/* paragraf dibuat sedikit panjang juga */
+.next-red-text p{
+    font-size: 18px;
+    line-height: 1.9;
+    opacity: 0.95;
+    max-width: 820px;
+    margin-bottom: 36px;
+}
+
+/* ✅ tombol setara & sejajar */
+.next-red-buttons{
+    display: flex;
+    gap: 18px;
+    align-items: stretch;
+}
+
+/* tombol jadi sama lebar */
+.btn-white{
+    font-family: "Oswald", Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    flex: 0 0 260px;           /* ✅ lebar sama persis */
+    height: 62px;
+    border: 3px solid #fff;
+    color: #fff;
+    text-decoration: none;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+}
+
+.btn-white:hover{
+    background: #fff;
+    color: var(--lotus-red);
+}
+
+/* kanan gambar */
+.next-red-image{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.next-red-image img{
+    width: 100%;
+    max-width: 820px;
+    max-height: 520px;
+    object-fit: contain;
+    display: block;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px){
+    .next-red-text h2{ font-size: 56px; }
+    .btn-white{ flex-basis: 230px; }
+}
+
+@media (max-width: 900px){
+    .top-bar { padding: 8px 20px; }
+    .main-nav { padding: 10px 20px 16px; gap: 30px; }
+    .logo { height: 110px; margin-top: -18px; }
+    .main-nav nav { gap: 24px; transform: translateY(-4px); }
+    .main-nav a { font-size: 15px; }
+
+    .delight { padding: 90px 20px; }
+    .delight-container { flex-direction: column; gap: 40px; }
+
+    .next-red { padding: 55px 0; }
+    .next-red-container{
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0 20px;
+        min-height: unset;
+        max-width: 100%;
+    }
+    .next-red-text{ max-width: 100%; }
+    .next-red-text h2{ font-size: 46px; }
+    .next-red-buttons{ width: 100%; }
+    .btn-white{ flex: 1; } /* mobile: tombol sama lebar memenuhi */
+    .next-red-image{ width: 100%; justify-content: center; }
+}
+
+/* ================= UNIQUE marbleeeeee SECTION ================= */
+.unique {
+    background-image: url("Marblee.jfif");
+    background-size: cover;
+    background-position: center top;   /* marble agak turun dikit */
+    background-repeat: no-repeat;
+
+    padding: 165px 0;                  /* tinggi pas, ga kegedean */
+}
+
+/* ================= CONTAINER ================= */
+.unique-container {
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+/* ================= GAMBAR ================= */
+.unique-images {
+    position: relative;
+    width: 50%;
+    min-height: 360px;                 /* kasih ruang biar ga numpuk */
+}
+
+.unique-images img {
+    position: absolute;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 18px 18px rgba(0,0,0,0.15));
+}
+
+/* STICK PANJANG — lebih gede & naik */
+.img-stick{
+    width: 370px;
+    top: -150px;          /* 🔥 ini yang bikin NAIK */
+    left: 75px;
+    transform: rotate(-10deg);
+    z-index: 1;          /* 🔥 biar nggak nutupin */
+}
+
+
+
+/* BISKUIT — gedein + kasih jarak */
+.img-pack {
+    width: 260px;                      /* 🔥 gedein */
+    top: 95px;
+    left: -10px;
+    transform: rotate(-8deg);
+}
+
+/* TOPLES 400g — kecilin & naikin */
+.img-jar {
+    width: 180px;                      /* 🔥 kecilin */
+    top: 98px;                        /* 🔥 naikin */
+    left: 280px;
+    transform: rotate(-5deg);
+}
+
+/* ================= TEKS ================= */
+.unique-text {
+    width: 50%;
+}
+
+.unique-text h2 {
+    font-size: 42px;                   /* pas kaya contoh */
+    font-weight: 800;
+    color: #c4161c;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.unique-text p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.7;
+    max-width: 420px;
+    margin-bottom: 32px;
+}
+
+/* BUTTON */
+.unique .btn-outline {
+    padding: 14px 32px;
+    font-size: 14px;
+}
+
+/* ================= CAMPAIGN SECTION ================= */
+.campaign{
+    background: #fff;
+    padding: 110px 0 90px;
+}
+
+/* ✅ Biar ga mepet layar kiri kanan */
+.campaign-container{
+    max-width: 1180px;     /* 🔥 dipersempit (biar kaya foto) */
+    margin: auto;
+    padding: 0 24px;       /* 🔥 jarak aman kiri kanan */
+    text-align: center;
+}
+
+/* title */
+.campaign-title{
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #c4161c;
+    margin-bottom: 65px;
+}
+
+/* grid 3 kolom */
+.campaign-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px;            /* 🔥 lebih rapat */
+}
+
+/* card */
+.campaign-card{
+    background: #f2f2f2;
+    padding: 34px 30px;   /* 🔥 sedikit diperkecil lagi */
+    text-align: left;
+    border: 1px solid #e0e0e0;
+}
+
+/* text di card */
+.campaign-card p{
+    font-size: 15px;
+    line-height: 1.75;
+    color: #555;
+    margin-bottom: 24px;
+}
+
+/* tombol */
+.campaign-card .btn-outline{
+    display: inline-block;
+    padding: 12px 26px;
+    font-size: 13px;
+    border: 2px solid #c4161c;
+    color: #c4161c;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.campaign-card .btn-outline:hover{
+    background: #c4161c;
+    color: #fff;
+}
+
+/* ================= CONTACT LOTUS (FINAL) ================= */
+.contact-lotus{
+    background: linear-gradient(180deg, #b01216 0%, #c4161c 45%, #b01216 100%);
+    padding: 90px 0 110px;
+}
+
+.contact-lotus-container{
+    max-width: 1280px;
+    margin: auto;
+    padding: 0 28px;
+    text-align: center;
+}
+
+/* Judul CONTACT + garis kiri kanan */
+.contact-lotus-title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    color: #fff;
+    font-family: "Oswald", Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 44px;
+    margin-bottom: 18px;
+    text-transform: uppercase;
+}
+
+.contact-lotus-title .line{
+    width: 70px;
+    height: 2px;
+    background: rgba(255,255,255,0.55);
+}
+
+/* alamat kecil mirip contoh */
+.contact-lotus-sub{
+    color: rgba(255,255,255,0.75);
+    font-style: italic;
+    font-size: 16px;
+    margin-bottom: 34px;
+}
+
+/* Form layout 2 kolom */
+.contact-lotus-form{
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 34px;
+    align-items: start;
+
+    /* panel tetap sama, cuma dibuat lebih enak */
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.14);
+    padding: 34px;
+}
+
+/* kiri input bertumpuk */
+.contact-left{
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* kanan textarea */
+.contact-right textarea{
+    height: 250px;
+    resize: none;
+}
+
+/* ✅ INPUT/TEXTAREA: dibikin putih/cream biar gak nyatu sama merah */
+.contact-lotus-form input,
+.contact-lotus-form textarea{
+    width: 100%;
+    padding: 18px 18px;
+
+    background: rgba(255,255,255,0.92);       /* putih cream */
+    border: 2px solid rgba(255, 255, 255, 0.918); /* garis halus */
+    outline: none;
+
+    color: #2b2b2b;                            /* teks gelap biar kebaca */
+    font-size: 16px;
+}
+
+/* placeholder abu soft (bukan putih pudar) */
+.contact-lotus-form input::placeholder,
+.contact-lotus-form textarea::placeholder{
+    color: rgba(0,0,0,0.38);
+    font-weight: 600;
+}
+
+/* fokus: lebih hidup tapi tetap kalem */
+.contact-lotus-form input:focus,
+.contact-lotus-form textarea:focus{
+    background: #ffffff;
+    border-color: rgba(255, 255, 255, 0.984);
+    box-shadow: 0 0 0 3px rgba(255,255,255,0.18);
+}
+
+/* tombol bawah tengah */
+.contact-lotus-actions{
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: center;
+    margin-top: 6px;
+}
+
+.btn-contact{
+    font-family: "Oswald", Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    padding: 14px 34px;
+    border: 2px solid #fff;
+    background: transparent;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-contact:hover{
+    background: #fff;
+    color: var(--lotus-red);
+}
+
+/* responsive biar aman */
+@media (max-width: 900px){
+    .contact-lotus-title{ font-size: 36px; }
+    .contact-lotus-form{
+        grid-template-columns: 1fr;
+        padding: 24px;
+    }
+    .contact-right textarea{ height: 220px; }
+}
+
+/* ================= SPACER PUTIH SEBELUM LOCATION ================= */
+.location-spacer{
+    height: 70px;              /* 🔥 jarak putih seperti contoh */
+    background: #fff;
+}
+
+/* ================= LOCATION SECTION ================= */
+.location-section{
+    background: var(--lotus-red);
+    padding: 70px 0 90px;
+}
+
+/* container */
+.location-container{
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 24px;
+    text-align: center;
+}
+
+/* judul LOCATION */
+.location-title{
+    font-family: "Oswald", Arial, Helvetica, sans-serif;
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #fff;
+    margin-bottom: 32px;
+    text-transform: uppercase;
+}
+
+/* pembungkus map (ini yang bikin ada jarak putih) */
+.location-map-wrapper{
+    background: #fff;          /* 🔥 jarak putih di sekeliling map */
+    padding: 14px;             /* 🔥 jarak putihnya */
+    border-radius: 2px;
+}
+
+/* iframe map */
+.location-map-wrapper iframe{
+    width: 100%;
+    height: 420px;
+    border: none;
+    display: block;
+}
